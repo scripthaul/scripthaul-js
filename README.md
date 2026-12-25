@@ -48,7 +48,7 @@ const playlistLatest = await client.channels.latest({ playlist: channel.uploads_
 
 ## Library and monitors
 
-Library coverage and scoped passage search cost zero credits. Fetch any missing transcripts through a normal job first; each successful cold delivery costs one credit and joins the shared library. Search supports quoted phrases and prefix terms and requires one channel or video scope.
+Library coverage and scoped passage search cost zero credits. Fetch any missing transcripts through a normal job first; each successful cold delivery costs one credit. Captions become searchable when you check coverage or search the channel or video. Search supports quoted phrases and prefix terms and requires one channel or video scope.
 
 Coverage reports `counts.uncaptioned` for known `no_captions` or `unavailable` videos without a searchable index. Those videos are excluded from `missing` and `counts.cold`; an existing index takes precedence. `complete: true` means the source snapshot is complete and nothing indexable is missing, so it can coexist with a positive uncaptioned count. Report that count without promising captions for every video.
 
